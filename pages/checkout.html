@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Taste & See Bar</title>
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="site-brand">
+            <img class="site-logo" src="../images/t.avif" alt="Taste & See Bar logo">
+            <h1>Taste & See Bar</h1>
+        </div>
+        <nav>
+            <a href="../index.html"><i class="fa fa-home"></i> Home</a>
+            <a href="about.html"><i class="fa fa-info-circle"></i> About</a>
+            <a href="shop.html"><i class="fa fa-store"></i> Menu</a>
+            <a href="types.html"><i class="fa fa-list"></i> Specials</a>
+            <a href="contact.html"><i class="fa fa-envelope"></i> Contact</a>
+            <a href="checkout.html"><i class="fa fa-credit-card"></i> Checkout</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div>
+                <p class="eyebrow">Fast checkout</p>
+                <h2>Complete your order in minutes</h2>
+                <p>Choose your favorite treats, fill in your details, and we’ll get your order ready.</p>
+            </div>
+            <img src="../images/11.webp" alt="Snack order ready to be checked out">
+        </section>
+
+        <section class="checkout-layout">
+            <div class="checkout-form-card">
+                <form id="checkout-form">
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" required>
+
+                    <label for="phone">Phone number</label>
+                    <input id="phone" name="phone" type="tel" placeholder="020 000 0000" required>
+
+                    <label for="notes">Delivery notes</label>
+                    <textarea id="notes" name="notes" rows="4" placeholder="Add any special requests"></textarea>
+
+                    <button type="submit">Place order</button>
+                    <p class="status-message" aria-live="polite"></p>
+                </form>
+            </div>
+
+            <aside class="summary-card">
+                <h3>Order summary</h3>
+                <ul class="checkout-items-list" data-checkout-items></ul>
+                <p class="price" data-checkout-total>Estimated total: GH₵ 0</p>
+                <p class="empty-cart-message" data-empty-cart>Choose a few items from the shop to begin your order.</p>
+                <p>Need help? Visit the <a href="contact.html">contact page</a>.</p>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Taste & See Bar</p>
+    </footer>
+
+    <script src="../src/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Taste & See Bar</title>
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="site-brand">
+            <img class="site-logo" src="../images/t.avif" alt="Taste & See Bar logo">
+            <h1>Taste & See Bar</h1>
+        </div>
+        <nav>
+            <a href="../index.html"><i class="fa fa-home"></i> Home</a>
+            <a href="about.html"><i class="fa fa-info-circle"></i> About</a>
+            <a href="shop.html"><i class="fa fa-store"></i> Menu</a>
+            <a href="types.html"><i class="fa fa-list"></i> Specials</a>
+            <a href="contact.html"><i class="fa fa-envelope"></i> Contact</a>
+            <a href="checkout.html"><i class="fa fa-credit-card"></i> Checkout</a>
+            <a href="sign.up.html"><i class="fa fa-user-plus"></i> Sign Up</a>
+            <a href="log.in.html"><i class="fa fa-sign-in-alt"></i> Login</a>
+        </nav>
+        <div class="cart-pill" aria-label="shopping cart summary">
+            <i class="fa fa-shopping-bag"></i>
+            <span><strong data-cart-count>0</strong> items</span>
+            <span class="cart-total" data-cart-total>GH₵ 0</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div>
+                <p class="eyebrow">Snacks & drinks</p>
+                <h2>Our menu is full of flavor</h2>
+                <p>Enjoy local favorites, refreshing drinks, and comforting snacks in one relaxed setting.</p>
+            </div>
+            <img src="../images/OIP (5).webp" alt="A variety of Taste & See bar drinks">
+        </section>
+
+        <section class="shop-spotlight">
+            <div class="shop-spotlight-copy">
+                <p class="eyebrow">Best sellers</p>
+                <h3>Recommended picks for your next visit</h3>
+                <p>These refreshments and snacks are easy crowd-pleasers if you want something quick, satisfying, and
+                    shareable.</p>
+                <a class="btn" href="checkout.html">Buy now</a>
+            </div>
+            <!-- <div class="shop-spotlight-list">
+                <div class="mini-item">
+                    <strong>Pine Ginger</strong>
+                    <span>Bright, zesty, and refreshing</span>
+                </div>
+                <div class="mini-item">
+                    <strong>Asaana</strong>
+                    <span>Rich, chilled, and satisfying</span>
+                </div>
+                <div class="mini-item">
+                    <strong>Chips & Adunlee</strong>
+                    <span>Perfect for sharing with friends</span>
+                </div>
+            </div> -->
+        </section>
+
+        <section class="featured-row">
+            <article class="product-card">
+                <img class="product-image" src="../images/R.webp" alt="Pine Ginger drink">
+                <h3>Pine Ginger</h3>
+                <p>A refreshing wellness drink with a crisp finish.</p>
+                <p class="price">GH₵ 15</p>
+                <button class="btn add-to-cart-btn" type="button" data-add-to-cart data-name="Pine Ginger"
+                    data-price="15">Buy now</button>
+            </article>
+            <article class="product-card">
+                <img class="product-image" src="../images/OIP (1).webp" alt="Asaana drink">
+                <h3>Asaana</h3>
+                <p>A smooth traditional drink served chilled.</p>
+                <p class="price">GH₵ 20</p>
+                <button class="btn add-to-cart-btn" type="button" data-add-to-cart data-name="Asaana"
+                    data-price="20">Buy now</button>
+            </article>
+            <article class="product-card">
+                <img class="product-image" src="../images/12.jpeg" alt="Snacks">
+                <h3>Chips & Adunlee</h3>
+                <p>Crunchy and satisfying, great for a quick bite.</p>
+                <p class="price">GH₵ 10</p>
+                <button class="btn add-to-cart-btn" type="button" data-add-to-cart data-name="Chips & Adunlee"
+                    data-price="10">Buy now</button>
+            </article>
+        </section>
+
+        <section class="grid">
+            <article class="product-card">
+                <img class="product-image" src="../images/s.webp" alt="RubyGlow drink">
+                <h3>RubyGlow</h3>
+                <p>It tastes very natural and nourishing.</p>
+                <p class="price">GH₵ 10</p>
+                <button class="btn add-to-cart-btn" type="button" data-add-to-cart data-name="RubyGlow"
+                    data-price="10">Buy now</button>
+            </article>
+            <article class="product-card">
+                <img class="product-image" src="../images/f.webp" alt="Mango Juice drink">
+                <h3>Mango Juice</h3>
+                <p>A sweet, refreshing drink served chilled.</p>
+                <p class="price">GH₵ 10</p>
+                <button class="btn add-to-cart-btn" type="button" data-add-to-cart data-name="Mango Juice"
+                    data-price="10">Buy now</button>
+            </article>
+            <article class="product-card">
+                <img class="product-image" src="../images/OIP (5).webp" alt="Sobolo drink">
+                <h3>Sobolo</h3>
+                <p>A popular, refreshing West African drink made from dried hibiscus leaves.</p>
+                <p class="price">GH₵ 12</p>
+                <button class="btn add-to-cart-btn" type="button" data-add-to-cart data-name="Sobolo"
+                    data-price="12">Buy now</button>
+            </article>
+            <article class="product-card">
+                <img class="product-image" src="../images/m.webp" alt="Lamugin drink">
+                <h3>Lamugin</h3>
+                <p>A traditional, spicy, non-alcoholic Ghanaian beverage from northern Ghana.</p>
+                <p class="price">GH₵ 20</p>
+                <button class="btn add-to-cart-btn" type="button" data-add-to-cart data-name="Lamugin"
+                    data-price="20">Buy now</button>
+            </article>
+            <article class="product-card">
+                <img class="product-image" src="../images/11.webp" alt="Kosua ne Meko snack">
+                <h3>Kosua ne Meko</h3>
+                <p>Popular Ghanaian street snack.</p>
+                <p class="price">GH₵ 20</p>
+                <button class="btn add-to-cart-btn" type="button" data-add-to-cart data-name="Kosua ne Meko"
+                    data-price="20">Buy now</button>
+            </article>
+            <article class="product-card">
+                <img class="product-image" src="../images/OIP (10).webp" alt="Condenced Toffe snack">
+                <h3>Condenced Toffe</h3>
+                <p>A highly popular, nostalgic Ghanaian street snack.</p>
+                <p class="price">GH₵ 5</p>
+                <button class="btn add-to-cart-btn" type="button" data-add-to-cart data-name="Condenced Toffe"
+                    data-price="5">Buy now</button>
+            </article>
+        </section>
+
+        <section class="cta-banner">
+            <div>
+                <p class="eyebrow">Fast checkout</p>
+                <h3>Ready to place your order?</h3>
+                <p>Select your favorites, enter your details, and check out in minutes.</p>
+            </div>
+            <a class="btn" href="checkout.html">Go to checkout</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Taste & See Bar</p>
+    </footer>
+    <script src="../src/script.js"></script>
+</body>
+
+</html>
